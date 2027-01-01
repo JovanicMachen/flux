@@ -1,0 +1,7 @@
+drafts/
+Flux*.html
+*.zip
+mark.txt
+m[0-9]*.png
+mobile.png
+node_modules/
